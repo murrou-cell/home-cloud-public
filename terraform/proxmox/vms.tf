@@ -50,7 +50,7 @@ locals {
     }
     k3s-dns = {
       vm_id             = 105
-      description       = "Dedicated DNS + VPN node — runs cloudflared-doh and warp-vpn with hostNetwork on a pinned static IP"
+      description       = "Dedicated DNS node — runs cloudflared-doh with hostNetwork on a pinned static IP"
       cores             = 1
       memory_mb         = 1536
       disk_size         = 10
